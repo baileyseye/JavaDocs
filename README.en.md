@@ -7,7 +7,7 @@
 
 **[English](README.en.md)** · [Русский](README.md)
 
-A collection of small Java classes, each demonstrating a Javadoc capability on a live example. This is not a library or an application — it is a study reference: open a class, read its Javadoc, and see how the tag looks in the source and what it does in the generated documentation.
+A collection of small Java classes, each demonstrating a Javadoc capability on a live example. This is not a library or an application. It is a study reference: open a class, read its Javadoc, and see how the tag looks in the source and what it does in the generated documentation.
 
 ## What's inside
 
@@ -25,7 +25,7 @@ A collection of small Java classes, each demonstrating a Javadoc capability on a
 
 ## How to view it
 
-There is no build file (Maven/Gradle) in the repository — it is a set of sources. There are two ways:
+There is no build file (Maven/Gradle) in the repository: it is a set of sources. There are two ways:
 
 1. **Read it in an IDE.** Open the project folder in IntelliJ IDEA or another IDE and navigate to the classes from the table above. Popups will show how the Javadoc renders.
 2. **Generate HTML.** From the repository root run:
@@ -34,7 +34,7 @@ There is no build file (Maven/Gradle) in the repository — it is a set of sourc
 javadoc -d docs -sourcepath src/main/java org.baileyseye org.baileyseye.javadoc org.baileyseye.javadoc.tags org.baileyseye.docroot org.baileyseye.docroot.impl org.baileyseye.constants
 ```
 
-The generated documentation appears in the `docs` folder — open `docs/index.html`. If `javadoc` complains about the source encoding, add `-encoding windows-1251`.
+The generated documentation appears in the `docs` folder. Open `docs/index.html`. If `javadoc` complains about the source encoding, add `-encoding windows-1251`.
 
 The `JavaDoc` class contains a `main` method, but it is a placeholder demonstrating `@see`, not a working application: there is no reason to run it.
 
@@ -66,4 +66,4 @@ src/main/java/org/baileyseye/
 
 ## License
 
-GNU General Public License v3.0 — see [LICENSE](LICENSE).
+GNU General Public License v3.0. See [LICENSE](LICENSE).
